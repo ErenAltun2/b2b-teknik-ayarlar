@@ -257,6 +257,7 @@ Ayrıntılar ve ekran görüntüleri Test ve Hata Raporu'ndadır.
 │     ├─ api/            API istemcisi ve tipler
 │     ├─ composables/    useSettings: durum, değişiklik takibi, BigInt bitwise
 │     └─ components/     SettingField, BitmaskField, ChangeSummaryDialog, ToggleSwitch
+├─ tools/extract_controls.js              eski sayfadan kontrolleri çıkaran konsol script'i
 ├─ tools/build_catalog.py                 ayar kataloğu üretici + doğrulama
 ├─ SQL-Sorguları/                         analizde kullanılan sorgular
 ├─ docs/screenshots/
