@@ -20,7 +20,8 @@ const value = computed({
   get: () => props.draft[props.def.key] ?? null,
   set: (v: string | null) => {
     // eslint-disable-next-line vue/no-mutating-props -- draft is a shared reactive store
-    props.draft[props.def.key] = v
+    // number input'lar Vue'da sayı olarak gelir; API her değeri string bekliyor
+    props.draft[props.def.key] = v === null || v === '' ? null : String(v)
   },
 })
 

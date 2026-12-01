@@ -32,7 +32,7 @@ namespace B2BStore.Settings.Api.Controllers
             return Ok(_service.GetRowSummaries());
         }
 
-        // GET /api/settings?row=0 → seçilen satırın ayarları
+        // GET /api/settings?row=1 → seçilen satırın ayarları (satırlar 1'den başlar)
         [HttpGet]
         public ActionResult<SettingsResponseDto> GetSettings([FromQuery] int row = 1)
         {
@@ -46,7 +46,7 @@ namespace B2BStore.Settings.Api.Controllers
             }
         }
 
-        // PUT /api/settings?row=0 → Kaydet butonu
+        // PUT /api/settings?row=1 → Kaydet butonu
         [HttpPut]
         public ActionResult<SaveSettingsResponseDto> SaveSettings([FromQuery] int row, [FromBody] SaveSettingsRequestDto request)
         {
